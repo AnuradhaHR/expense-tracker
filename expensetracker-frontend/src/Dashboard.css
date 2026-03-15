@@ -1,0 +1,184 @@
+/* Dashboard.css */
+.dashboard-container {
+  display: flex;
+  font-family: 'Arial', sans-serif;
+  height: 100vh;
+  background-color: #f0f2f5;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #1e1e2f;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+  font-size: 22px;
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px 0;
+  cursor: pointer;
+  border-radius: 8px;
+  padding-left: 10px;
+  transition: background 0.2s;
+}
+
+.sidebar li:hover {
+  background-color: #343454;
+}
+
+.sidebar li.active {
+  background-color: #4e4eb8;
+  font-weight: bold;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  padding: 25px 30px;
+  overflow-y: auto;
+}
+
+/* Top cards */
+.top-cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.card {
+  flex: 1;
+  padding: 25px;
+  border-radius: 15px;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card.income p {
+  color: #27ae60;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.card.expense p {
+  color: #c0392b;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.card.balance p {
+  color: #2980b9;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Add expense form */
+.add-expense-form {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+.add-expense-form h4 {
+  margin-bottom: 15px;
+}
+
+.add-expense-form form {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.add-expense-form input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.add-expense-form button {
+  padding: 10px 20px;
+  background-color: #4e4eb8;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-expense-form button:hover {
+  background-color: #6a6ad0;
+}
+
+/* Expense overview chart */
+.expense-overview {
+  margin-bottom: 30px;
+}
+
+.overview-chart {
+  height: 180px;
+  background-color: #fff;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Recent transactions */
+.recent-transactions table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.recent-transactions th, .recent-transactions td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.recent-transactions th {
+  background-color: #f8f8f8;
+}
+
+.recent-transactions tr:hover {
+  background-color: #f1f1f1;
+}
+
+.delete-btn {
+  background-color: #c0392b;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.delete-btn:hover {
+  background-color: #e74c3c;
+}

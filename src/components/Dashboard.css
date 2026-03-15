@@ -1,0 +1,143 @@
+body{
+margin:0;
+font-family:Arial;
+background:#f4f6fb;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:fixed;
+top:0;
+left:0;
+right:0;
+height:60px;
+background:#fff;
+display:flex;
+align-items:center;
+padding-left:30px;
+border-bottom:1px solid #ddd;
+}
+
+.logo{
+color:#4F46E5;
+}
+
+/* LAYOUT */
+
+.main-layout{
+display:flex;
+margin-top:60px;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:220px;
+height:100vh;
+background:#fff;
+padding-top:20px;
+border-right:1px solid #ddd;
+}
+
+.sidebar ul{
+list-style:none;
+padding:0;
+}
+
+.sidebar li{
+padding:15px 20px;
+}
+
+.sidebar a{
+text-decoration:none;
+color:#333;
+}
+
+.sidebar .active{
+background:#e8ebff;
+border-radius:6px;
+}
+
+/* PAGE */
+
+.page-content{
+flex:1;
+padding:30px;
+}
+
+/* CARDS */
+
+.cards{
+display:flex;
+gap:25px;
+margin-bottom:30px;
+}
+
+.card{
+background:white;
+padding:20px;
+flex:1;
+border-radius:12px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.income{
+color:green;
+}
+
+.expense{
+color:red;
+}
+
+.balance{
+color:#4F46E5;
+}
+
+/* CHART */
+
+.chart-box{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+margin-bottom:30px;
+}
+
+.chart-content{
+display:flex;
+align-items:center;
+gap:40px;
+}
+
+.spent{
+color:#4F46E5;
+font-size:18px;
+}
+
+.balance-text{
+color:#38BDF8;
+font-size:18px;
+}
+
+/* TABLE */
+
+.table-box{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th, td{
+padding:12px;
+border-bottom:1px solid #ddd;
+text-align:left;
+}
+
